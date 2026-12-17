@@ -32,5 +32,7 @@ PAI LAB NO#16/
     README.md
     requirements.txt
     .gitignore
+## Project Status
+Project documentation completed.
 ## Author
 ALI HAMZA
